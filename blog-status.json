@@ -1,20 +1,20 @@
 {
  "strona": "krakow-transfers.com",
- "przebieg": "2026-11-30T19:27:24.151Z",
+ "przebieg": "2026-12-02T06:29:03.450Z",
  "ok": true,
  "problemy": 0,
- "artykuly_auto": 21,
+ "artykuly_auto": 22,
  "artykuly_reczne": 96,
- "stron_auto": 189,
- "ostatni_nowy": "2026-11-29",
+ "stron_auto": 198,
+ "ostatni_nowy": "2026-12-02",
  "co_ile_dni": 3,
  "jezyki": 9,
  "braki_jezykow": 0,
  "najnowsze": [
+  "Wypożyczenie fotografa lub przewodnika na transfer - sesja zdjęciowa po drodze do Zakopanego",
   "Oscypek, kwaśnica i oscypkowy szlak — kulinarne smaki Zakopanego dla turystów",
   "Transfer firmowy a RODO — jak dbamy o dane pasażerów przy rezerwacji",
   "Transfer firmowy na targi i eventy branżowe w Krakowie — logistyka dla wielu lotów naraz",
-  "Z lotniska Kraków-Balice prosto do Zakopanego — jak zaplanować przejazd w góry",
-  "Lotnisko Katowice czy Kraków-Balice — które wybrać, jadąc do Zakopanego"
+  "Z lotniska Kraków-Balice prosto do Zakopanego — jak zaplanować przejazd w góry"
  ]
 }
