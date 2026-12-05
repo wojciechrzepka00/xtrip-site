@@ -1,20 +1,20 @@
 {
  "strona": "krakow-transfers.com",
- "przebieg": "2026-12-04T14:59:43.949Z",
+ "przebieg": "2026-12-05T15:48:30.395Z",
  "ok": true,
  "problemy": 0,
- "artykuly_auto": 22,
+ "artykuly_auto": 23,
  "artykuly_reczne": 96,
- "stron_auto": 198,
- "ostatni_nowy": "2026-12-02",
+ "stron_auto": 207,
+ "ostatni_nowy": "2026-12-05",
  "co_ile_dni": 3,
  "jezyki": 9,
  "braki_jezykow": 0,
  "najnowsze": [
+  "Jak zapłacić za transfer — gotówka, karta czy przelew online przed podróżą",
   "Wypożyczenie fotografa lub przewodnika na transfer - sesja zdjęciowa po drodze do Zakopanego",
   "Oscypek, kwaśnica i oscypkowy szlak — kulinarne smaki Zakopanego dla turystów",
   "Transfer firmowy a RODO — jak dbamy o dane pasażerów przy rezerwacji",
-  "Transfer firmowy na targi i eventy branżowe w Krakowie — logistyka dla wielu lotów naraz",
-  "Z lotniska Kraków-Balice prosto do Zakopanego — jak zaplanować przejazd w góry"
+  "Transfer firmowy na targi i eventy branżowe w Krakowie — logistyka dla wielu lotów naraz"
  ]
 }
